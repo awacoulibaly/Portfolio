@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Awa Coulibaly | Économie de l'environnement & Communication</title>
+
+    <meta name="description"
+          content="Portfolio professionnel d'Awa Coulibaly — Économie de l'environnement, développement durable, design graphique et community management.">
+
+    <meta name="author" content="Awa Coulibaly">
+
+    <style>
+
+        :root {
+            --primary: #173f35;
+            --primary-light: #245c4d;
+            --secondary: #c7a66b;
+            --cream: #f8f5ee;
+            --white: #ffffff;
+            --dark: #17201d;
+            --gray: #68736f;
+            --light-gray: #e8ebe8;
+
+            --font-title: Georgia, "Times New Roman", serif;
+            --font-body: "Segoe UI", Arial, sans-serif;
+
+            --container: 1180px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--dark);
+            background: var(--cream);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(92%, var(--container));
+            margin: auto;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(248, 245, 238, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(23, 63, 53, 0.08);
+        }
+
+        .navbar {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .logo {
+            font-family: var(--font-title);
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .logo span { color: var(--secondary); }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark);
+            transition: 0.3s ease;
+        }
+
+        .nav-links a:hover { color: var(--secondary); }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: transparent;
+            font-size: 1.7rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        .hero {
+            min-height: 100vh;
+            padding-top: 80px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(120deg, rgba(23, 63, 53, 0.96), rgba(23, 63, 53, 0.86));
+            color: var(--white);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .hero-text .eyebrow {
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-family: var(--font-title);
+            font-size: clamp(3rem, 7vw, 5.8rem);
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span { color: var(--secondary); }
+
+        .hero-description {
+            max-width: 650px;
+            color: rgba(255,255,255,0.82);
+            font-size: 1.08rem;
+            margin-bottom: 35px;
+            text-align: left;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: rgba(199, 166, 107, 0.15);
+            border: 1px solid rgba(199, 166, 107, 0.4);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 24px;
+            border-radius: 4px;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .btn-primary { background: var(--secondary); color: var(--dark); }
+        .btn-primary:hover { transform: translateY(-3px); opacity: 0.9; }
+
+        .btn-outline { border: 1px solid rgba(255,255,255,0.5); color: var(--white); }
+        .btn-outline:hover { background: var(--white); color: var(--primary); }
+
+        .hero-card {
+            position: relative;
+            min-height: 420px;
+            border: 1px solid rgba(255,255,255,0.15);
+            background: rgba(255,255,255,0.07);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .hero-card-inner { text-align: center; }
+
+        .hero-initial {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--secondary);
+            color: var(--primary);
+            font-family: var(--font-title);
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .hero-card p { color: rgba(255,255,255,0.75); text-align: center; }
+
+        section { padding: 110px 0; }
+
+        .section-header { max-width: 720px; margin-bottom: 55px; }
+
+        .section-label {
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: var(--font-title);
+            font-size: clamp(2.3rem, 5vw, 3.5rem);
+            line-height: 1.15;
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+
+        .section-intro { color: var(--gray); }
+
+        .sommaire { background: var(--white); padding: 30px 0; }
+
+        .sommaire-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px 35px;
+            list-style: none;
+        }
+
+        .sommaire-list a { color: var(--primary); font-weight: 600; transition: 0.3s ease; }
+        .sommaire-list a:hover { color: var(--secondary); }
+
+        .about { background: var(--cream); }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: start;
+        }
+
+        .about-text p { margin-bottom: 20px; color: var(--gray); }
+
+        .about-highlight {
+            border-left: 3px solid var(--secondary);
+            padding-left: 25px;
+            margin-top: 30px;
+        }
+
+        .about-highlight p {
+            font-family: var(--font-title);
+            font-size: 1.3rem;
+            color: var(--primary);
+            text-align: left;
+        }
+
+        .about-status {
+            margin-top: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .status-block h4 {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--secondary);
+            margin-bottom: 12px;
+        }
+
+        .status-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+
+        .status-tag {
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: var(--white);
+            border: 1px solid var(--light-gray);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .status-tag.available {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .formation { background: var(--white); }
+
+        .formation-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .formation-card {
+            padding: 35px;
+            background: var(--cream);
+            border: 1px solid var(--light-gray);
+            transition: 0.3s ease;
+        }
+
+        .formation-card:hover { transform: translateY(-5px); border-color: var(--secondary); }
+
+        .formation-date {
+            color: var(--secondary);
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .formation-card h3 {
+            font-family: var(--font-title);
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .formation-card p { color: var(--gray); }
+
+        .skills { background: var(--primary); color: var(--white); }
+        .skills .section-title { color: var(--white); }
+        .skills .section-intro { color: rgba(255,255,255,0.7); }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            padding: 30px;
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.05);
+        }
+
+        .skill-card h3 {
+            font-family: var(--font-title);
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--secondary);
+        }
+
+        .skill-card p { color: rgba(255,255,255,0.7); }
+
+        .associatif { background: var(--cream); }
+
+        .associatif-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .associatif-card {
+            background: var(--white);
+            border: 1px solid var(--light-gray);
+            padding: 35px;
+        }
+
+        .associatif-role {
+            color: var(--secondary);
+            font-size: 0.78rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .associatif-card h3 {
+            font-family: var(--font-title);
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .associatif-card ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .associatif-card li {
+            padding-left: 20px;
+            position: relative;
+            color: var(--gray);
+            text-align: justify;
+        }
+
+        .associatif-card li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .projects { background: var(--white); }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .project-card {
+            background: var(--cream);
+            border: 1px solid var(--light-gray);
+            overflow: hidden;
+        }
+
+        .project-image {
+            height: 230px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-family: var(--font-title);
+            font-size: 2rem;
+        }
+
+        .project-content { padding: 30px; }
+
+        .project-content h3 {
+            font-family: var(--font-title);
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .project-content p { color: var(--gray); margin-bottom: 20px; }
+
+        .project-link { color: var(--primary); font-weight: bold; }
+        .project-link:hover { color: var(--secondary); }
+
+        .documents { background: var(--cream); }
+
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .document-card {
+            padding: 35px;
+            background: var(--white);
+            border: 1px solid var(--light-gray);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .document-icon { font-size: 2rem; margin-bottom: 20px; }
+
+        .document-card h3 { font-family: var(--font-title); color: var(--primary); margin-bottom: 10px; }
+
+        .document-card p { color: var(--gray); margin-bottom: 25px; flex-grow: 1; }
+
+        .document-button {
+            display: inline-block;
+            padding: 10px 18px;
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            font-weight: 600;
+            border-radius: 3px;
+        }
+
+        .document-button:hover { background: var(--secondary); color: var(--dark); }
+
+        .links { background: var(--white); }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .link-card { padding: 25px; background: var(--cream); border: 1px solid var(--light-gray); }
+        .link-card h3 { color: var(--primary); margin-bottom: 8px; }
+        .link-card p { color: var(--gray); font-size: 0.9rem; margin-bottom: 15px; text-align: left; }
+        .link-card a { color: var(--primary); font-weight: bold; word-break: break-word; }
+
+        .contact { background: var(--primary); color: var(--white); }
+        .contact .section-title { color: var(--white); }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 70px;
+        }
+
+        .contact-info p { color: rgba(255,255,255,0.72); margin-bottom: 25px; }
+
+        .contact-details { display: flex; flex-direction: column; gap: 15px; }
+        .contact-details a { color: var(--white); transition: 0.3s ease; }
+        .contact-details a:hover { color: var(--secondary); }
+
+        .contact-form { display: flex; flex-direction: column; gap: 18px; }
+        .form-group { display: flex; flex-direction: column; gap: 7px; }
+        .form-group label { font-size: 0.85rem; font-weight: 600; }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.18);
+            color: var(--white);
+            font-family: inherit;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus { border-color: var(--secondary); }
+
+        .form-group textarea { min-height: 160px; resize: vertical; }
+
+        .form-submit {
+            border: none;
+            cursor: pointer;
+            background: var(--secondary);
+            color: var(--dark);
+            padding: 14px 25px;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .form-submit:hover { opacity: 0.9; }
+
+        footer { padding: 35px 0; background: #102d27; color: rgba(255,255,255,0.65); }
+
+        .footer-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .footer-name { font-family: var(--font-title); color: var(--white); font-size: 1.2rem; }
+        .footer-social { display: flex; gap: 20px; }
+        .footer-social a:hover { color: var(--secondary); }
+
+        @media (max-width: 900px) {
+            .hero-content, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .hero-card { min-height: 300px; }
+            .formation-grid, .projects-grid, .associatif-grid { grid-template-columns: 1fr; }
+            .skills-grid, .documents-grid, .links-grid { grid-template-columns: repeat(2, 1fr); }
+            .nav-links {
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--cream);
+                display: none;
+                flex-direction: column;
+                padding: 25px;
+                gap: 20px;
+            }
+            .nav-links.active { display: flex; }
+            .menu-toggle { display: block; }
+        }
+
+        @media (max-width: 600px) {
+            section { padding: 80px 0; }
+            .skills-grid, .documents-grid, .links-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 3.2rem; }
+            .footer-content { flex-direction: column; text-align: center; }
+        }
+
+    </style>
+</head>
+<body>
+<header>
+    <div class="container navbar">
+        <a href="#accueil" class="logo">Awa <span>Coulibaly</span></a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#associatif">Engagement associatif</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#documents">Documents</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="accueil">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <div class="eyebrow">Portfolio professionnel</div>
+            <h1>Awa <span>Coulibaly</span></h1>
+            <p class="hero-description">
+                Économiste de l'environnement et du développement durable,
+                avec une expertise complémentaire en design graphique et
+                community management.
+            </p>
+            <div class="hero-buttons">
+                <a href="LIEN_VERS_TON_CV" target="_blank" class="btn btn-primary">Découvrir mon parcours</a>
+                <a href="LIEN_VERS_TON_CV" target="_blank" class="btn btn-outline">Consulter mon CV</a>
+            </div>
+            <div class="hero-meta">
+                <span class="hero-badge">✅ Disponibilité immédiate</span>
+                <span class="hero-badge">🌿 Chargée de projets environnement</span>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="hero-card-inner">
+                <div class="hero-initial">AC</div>
+                <p>Environnement · Développement durable · Communication</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="sommaire">
+    <div class="container">
+        <ul class="sommaire-list">
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#associatif">Engagement associatif</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#documents">Documents</a></li>
+            <li><a href="#contact">Échangeons</a></li>
+        </ul>
+    </div>
+</section>
+
+<section class="about" id="apropos">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">À propos</div>
+            <h2 class="section-title">
+                Un profil à la croisée de l'environnement,
+                de l'analyse et de la communication.
+            </h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    Je suis Awa Coulibaly, diplômée d'un Master en
+                    Économie de l'Environnement et Développement Durable.
+                </p>
+                <p>
+                    Mon parcours s'inscrit dans une volonté de contribuer
+                    aux enjeux liés à l'environnement, au développement
+                    durable, aux politiques publiques et à la transition
+                    écologique.
+                </p>
+                <p>
+                    Je développe également des compétences en communication
+                    digitale, design graphique et community management afin
+                    de mieux valoriser les projets, les initiatives et les
+                    messages liés au développement durable.
+                </p>
+            </div>
+
+            <div>
+                <div class="about-highlight">
+                    <p>
+                        « Mettre l'analyse, la créativité et la communication
+                        au service de projets porteurs de sens. »
+                    </p>
+                </div>
+
+                <div class="about-status">
+                    <div class="status-block">
+                        <h4>Disponibilité</h4>
+                        <div class="status-tags">
+                            <span class="status-tag available">Immédiate</span>
+                        </div>
+                    </div>
+
+                    <div class="status-block">
+                        <h4>Postes recherchés</h4>
+                        <div class="status-tags">
+                            <span class="status-tag">Chargée de projets environnement</span>
+                            <span class="status-tag">Chargée d'études environnement / énergie</span>
+                            <span class="status-tag">Chargée de projets climat / développement durable</span>
+                            <span class="status-tag">Chargée de communication / projets à impact</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="formation" id="formation">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Formation</div>
+            <h2 class="section-title">
+                Un parcours entre économie,
+                environnement et communication.
+            </h2>
+        </div>
+
+        <div class="formation-grid">
+            <article class="formation-card">
+                <div class="formation-date">Formation universitaire</div>
+                <h3>Master en Économie de l'Environnement et Développement Durable</h3>
+                <p>
+                    Formation spécialisée dans l'analyse économique
+                    des problématiques environnementales et les enjeux
+                    du développement durable.
+                </p>
+            </article>
+
+            <article class="formation-card">
+                <div class="formation-date">Formation professionnelle</div>
+                <h3>CPS Design Graphique et Community Management — Simplon Sénégal</h3>
+                <p>
+                    Formation professionnelle axée sur le design graphique,
+                    la communication digitale, la création de contenus et
+                    le community management.
+                </p>
+            </article>
+
+            <article class="formation-card">
+                <div class="formation-date">À compléter</div>
+                <h3>NOM DE LA FORMATION</h3>
+                <p>DESCRIPTION DE LA FORMATION À RENSEIGNER.</p>
+            </article>
+
+            <article class="formation-card">
+                <div class="formation-date">À compléter</div>
+                <h3>NOM DE LA FORMATION</h3>
+                <p>DESCRIPTION DE LA FORMATION À RENSEIGNER.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="competences">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Compétences</div>
+            <h2 class="section-title">Des compétences complémentaires.</h2>
+            <p class="section-intro">
+                Un profil combinant analyse, environnement,
+                gestion de projet et communication digitale.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+            <article class="skill-card">
+                <h3>Environnement & développement durable</h3>
+                <p>
+                    Analyse des enjeux environnementaux,
+                    développement durable, politiques publiques
+                    et transition écologique.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Analyse économique</h3>
+                <p>
+                    Analyse de données, recherche, traitement
+                    de données et approche économétrique.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Gestion de projet</h3>
+                <p>
+                    Participation à la conception, au suivi
+                    et à la mise en œuvre de projets.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Design graphique</h3>
+                <p>
+                    Création de visuels, supports de communication,
+                    identité visuelle et contenus digitaux.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Community management</h3>
+                <p>
+                    Création de contenus, animation des réseaux sociaux
+                    et communication digitale.
+                </p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Outils numériques</h3>
+                <p>
+                    Canva, Excel, Google Forms, outils de création
+                    de contenus et logiciels d'analyse de données.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="associatif" id="associatif">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Projets associatifs</div>
+            <h2 class="section-title">
+                Un engagement bénévole au service
+                du climat et de la solidarité.
+            </h2>
+            <p class="section-intro">
+                Des missions bénévoles menées en parallèle de mon parcours,
+                autour de l'action climatique, de la sécurité alimentaire
+                et de l'accès à l'éducation.
+            </p>
+        </div>
+
+        <div class="associatif-grid">
+            <article class="associatif-card">
+                <div class="associatif-role">Bénévolat</div>
+                <h3>Chargée de projet environnement — Association Demos</h3>
+                <ul>
+                    <li>
+                        Atelier de 5 jours à Thiès organisé par l'OIM
+                        sur le thème « Diaspora pour l'action climatique
+                        et la sécurité alimentaire ».
+                    </li>
+                    <li>Semaine du climat organisée par Enda Énergie.</li>
+                    <li>
+                        Programme Citoyenneté 3D, en consortium avec
+                        l'association YOON et financé par la Fondation
+                        Naumann : organisation d'un événement « Femmes
+                        et Numérique » sur 3 journées de formation
+                        et de création.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="associatif-card">
+                <div class="associatif-role">Bénévolat</div>
+                <h3>Chargée de développement — Fondation MKD</h3>
+                <ul>
+                    <li>Recensement des élèves défavorisés.</li>
+                    <li>Paiement de la scolarité pour les élèves identifiés.</li>
+                    <li>Octroi de kits scolaires aux élèves défavorisés.</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="projects" id="projets">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Projets</div>
+            <h2 class="section-title">Quelques projets et réalisations.</h2>
+            <p class="section-intro">
+                Cette section peut accueillir tes projets universitaires,
+                professionnels, associatifs et entrepreneuriaux.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">Projet 01</div>
+                <div class="project-content">
+                    <h3>Bamanan Yirwa</h3>
+                    <p>
+                        Projet entrepreneurial autour de la valorisation
+                        des déchets de mangues et du développement d'un
+                        biomatériau destiné à la maroquinerie écoresponsable.
+                    </p>
+                    <a href="LIEN_PROJET_BAMANAN_YIRWA" target="_blank" class="project-link">Découvrir le projet →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">Projet 02</div>
+                <div class="project-content">
+                    <h3>Projet environnemental</h3>
+                    <p>Ajoute ici une courte présentation de ton projet, étude ou expérience professionnelle.</p>
+                    <a href="LIEN_PROJET_02" target="_blank" class="project-link">Voir le projet →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">Projet 03</div>
+                <div class="project-content">
+                    <h3>Projet associatif</h3>
+                    <p>Ajoute ici la présentation d'une expérience associative ou d'un projet collectif.</p>
+                    <a href="LIEN_PROJET_03" target="_blank" class="project-link">En savoir plus →</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">Projet 04</div>
+                <div class="project-content">
+                    <h3>Création graphique</h3>
+                    <p>Ajoute ici une présentation d'un travail de design graphique ou de communication digitale.</p>
+                    <a href="LIEN_PROJET_04" target="_blank" class="project-link">Voir la réalisation →</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="documents" id="documents">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Documents</div>
+            <h2 class="section-title">Mon parcours en quelques documents.</h2>
+            <p class="section-intro">Consultez mon CV, mon mémoire et mes autres ressources professionnelles.</p>
+        </div>
+
+        <div class="documents-grid">
+            <article class="document-card">
+                <div class="document-icon">📄</div>
+                <h3>Curriculum Vitae</h3>
+                <p>Mon CV présente mon parcours académique, mes expériences, mes compétences et mes réalisations.</p>
+                <a href="LIEN_VERS_TON_CV" target="_blank" class="document-button">Consulter mon CV</a>
+            </article>
+
+            <article class="document-card">
+                <div class="document-icon">🎓</div>
+                <h3>Mémoire de Master</h3>
+                <p>Mon mémoire de Master en Économie de l'Environnement et Développement Durable.</p>
+                <a href="LIEN_VERS_TON_MEMOIRE" target="_blank" class="document-button">Consulter mon mémoire</a>
+            </article>
+
+            <article class="document-card">
+                <div class="document-icon">🎨</div>
+                <h3>Portfolio créatif</h3>
+                <p>Retrouvez ici mes réalisations en design graphique, communication et création de contenus.</p>
+                <a href="LIEN_VERS_TON_PORTFOLIO" target="_blank" class="document-button">Voir mes réalisations</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="links">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Présence en ligne</div>
+            <h2 class="section-title">Retrouvez-moi en ligne.</h2>
+        </div>
+
+        <div class="links-grid">
+            <article class="link-card">
+                <h3>LinkedIn</h3>
+                <p>Mon profil professionnel.</p>
+                <a href="https://www.linkedin.com/in/awa-coulibaly" target="_blank">www.linkedin.com/in/awa-coulibaly</a>
+            </article>
+
+            <article class="link-card">
+                <h3>Portfolio</h3>
+                <p>Lien vers mon portfolio ou mes réalisations.</p>
+                <a href="LIEN_PORTFOLIO" target="_blank">Ajouter le lien →</a>
+            </article>
+
+            <article class="link-card">
+                <h3>Autre plateforme</h3>
+                <p>Ajoutez ici un autre lien professionnel.</p>
+                <a href="AUTRE_LIEN" target="_blank">Ajouter le lien →</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Échangeons</div>
+            <h2 class="section-title">Un projet, une opportunité ou simplement envie d'échanger ?</h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p>
+                    Je suis disponible pour échanger autour de projets,
+                    d'opportunités professionnelles, de collaborations
+                    ou de sujets liés à l'environnement, au développement
+                    durable et à la communication.
+                </p>
+
+                <div class="contact-details">
+                    <a href="mailto:awacoulibaly267@gmail.com">✉️ awacoulibaly267@gmail.com</a>
+                    <a href="tel:+221778685195">📞 +221 77 868 51 95</a>
+                    <a href="https://www.linkedin.com/in/awa-coulibaly" target="_blank">💼 LinkedIn</a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Votre adresse email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message..." required></textarea>
+                </div>
+
+                <button type="submit" class="form-submit">Envoyer votre message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <div>
+            <div class="footer-name">Awa Coulibaly</div>
+            <small>© 2026 — Tous droits réservés.</small>
+        </div>
+
+        <div class="footer-social">
+            <a href="mailto:awacoulibaly267@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/awa-coulibaly" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("active");
+        });
+    });
+
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const message = document.getElementById("message").value;
+
+        const subject = encodeURIComponent("Message depuis mon portfolio — " + name);
+
+        const body = encodeURIComponent(
+            "Bonjour Awa,\n\n" +
+            message +
+            "\n\nNom : " + name +
+            "\nEmail : " + email
+        );
+
+        window.location.href =
+            "mailto:awacoulibaly267@gmail.com" +
+            "?subject=" + subject +
+            "&body=" + body;
+    });
+</script>
+
+</body>
+</html>
